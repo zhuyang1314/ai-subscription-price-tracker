@@ -1,8 +1,8 @@
 {
   "generated_for_date": "2026-12-15",
   "board_last_refresh_at": "2026-12-15T00:02:26.934Z",
-  "fx_rate_usd_cny": 6.687954,
-  "methodology": "Lowest confirmed, in-stock, monthly-rankable quote per standard group, excluding high-risk, credential-requiring, outlier, shared/seat and seller-owned-account offers. Prices are timestamped snapshots, not promises. Seller links are intentionally omitted from this public dataset. Where fee_status is undisclosed_on_board, the monthly equivalent excludes any checkout fee not shown on the board; re-verify the checkout total before paying.",
+  "fx_rate_usd_cny": 6.701737,
+  "methodology": "Lowest confirmed, in-stock, monthly-rankable quote per standard group from the daily aggregator board snapshot, excluding high-risk, credential-requiring, outlier, no-warranty/drop-risk, shared/seat and seller-owned-account offers. Fee-inclusive quotes rank ahead of fee-undisclosed ones. Group-low anchors are separately re-checked on seller pages for the personal board; rows here are board snapshots, not individually seller-page verified. Prices are timestamped snapshots, not promises. Seller links are intentionally omitted from this public dataset. Where fee_status is undisclosed_on_board, the monthly equivalent excludes any checkout fee not shown on the board; re-verify the checkout total before paying.",
   "rows": [
     {
       "service": "ChatGPT",
@@ -16,7 +16,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T00:02:26.934Z",
+      "checked_at": "2026-12-15T16:21:30.828Z",
       "source_type": "aggregator"
     },
     {
@@ -31,22 +31,22 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "卡密",
       "risk_level": "中",
-      "checked_at": "2026-12-15T00:02:26.934Z",
+      "checked_at": "2026-12-15T16:21:30.828Z",
       "source_type": "aggregator"
     },
     {
       "service": "ChatGPT",
       "group": "ChatGPT Plus · 自有账号代充",
-      "plan": "🔥【官网直充秒充】G|P|T Plus 1个月会员充自己号 无质保｜5%概率掉订阅",
-      "total_price_cny": 98,
+      "plan": "【官方正价充值】菲区plus/质保订阅30天/售后稳定/充值自己号码",
+      "total_price_cny": 107,
       "period_months": 1,
       "period_days": null,
-      "monthly_equiv_cny": 98,
-      "monthly_fee_inclusive_cny": null,
-      "fee_status": "undisclosed_on_board",
+      "monthly_equiv_cny": 109.94,
+      "monthly_fee_inclusive_cny": 109.94,
+      "fee_status": "included",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T00:02:26.934Z",
+      "checked_at": "2026-12-15T16:21:30.828Z",
       "source_type": "aggregator"
     },
     {
@@ -61,7 +61,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T00:02:26.934Z",
+      "checked_at": "2026-12-15T16:21:30.828Z",
       "source_type": "aggregator"
     },
     {
@@ -76,22 +76,22 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T00:02:26.934Z",
+      "checked_at": "2026-12-15T16:21:30.828Z",
       "source_type": "aggregator"
     },
     {
       "service": "ChatGPT",
       "group": "ChatGPT Pro 20X · 自有账号代充",
-      "plan": "🔥🔥🔥🔥🔥【官方正价直充】G Pro20x 30天会员直充自己号【同步官方售后】 带官方发票账单（1号1卡1付）24小时全自动充值----限时优惠",
-      "total_price_cny": 959.99,
+      "plan": "【🔥🔥🔥可续费，开票快】官方正价直充 GP,T Pro200(20x)30天会员直充自己号 质保30天 可开发票 带官方发票账单（1号1卡1付）24小时全",
+      "total_price_cny": 959.9,
       "period_months": 1,
       "period_days": null,
-      "monthly_equiv_cny": 959.99,
+      "monthly_equiv_cny": 959.9,
       "monthly_fee_inclusive_cny": null,
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T00:02:26.934Z",
+      "checked_at": "2026-12-15T16:21:30.828Z",
       "source_type": "aggregator"
     },
     {
@@ -106,7 +106,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T00:02:26.934Z",
+      "checked_at": "2026-12-15T16:21:30.828Z",
       "source_type": "aggregator"
     },
     {
@@ -121,7 +121,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T00:02:26.934Z",
+      "checked_at": "2026-12-15T16:21:30.828Z",
       "source_type": "aggregator"
     },
     {
@@ -136,7 +136,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T00:02:26.934Z",
+      "checked_at": "2026-12-15T16:21:30.828Z",
       "source_type": "aggregator"
     },
     {
@@ -151,7 +151,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T00:02:26.934Z",
+      "checked_at": "2026-12-15T16:21:30.828Z",
       "source_type": "aggregator"
     },
     {
@@ -166,7 +166,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T00:02:26.934Z",
+      "checked_at": "2026-12-15T16:21:30.828Z",
       "source_type": "aggregator"
     },
     {
@@ -181,7 +181,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T00:02:26.934Z",
+      "checked_at": "2026-12-15T16:21:30.828Z",
       "source_type": "aggregator"
     },
     {
@@ -202,13 +202,13 @@
     {
       "service": "Google AI · Gemini",
       "group": "Google AI · Gemini Pro · 自有账号代充",
-      "plan": "【官方实付】Gemini Pro月卡代充 质保订阅30天",
-      "total_price_cny": 105,
+      "plan": "Gemini Pro 月卡直充",
+      "total_price_cny": 107.5,
       "period_months": 1,
       "period_days": null,
-      "monthly_equiv_cny": 105,
-      "monthly_fee_inclusive_cny": null,
-      "fee_status": "undisclosed_on_board",
+      "monthly_equiv_cny": 110.4,
+      "monthly_fee_inclusive_cny": 110.4,
+      "fee_status": "included",
       "account_type": "自有账号代充",
       "risk_level": "中",
       "checked_at": "2026-12-15T00:02:26.934Z",
@@ -226,7 +226,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T00:02:26.934Z",
+      "checked_at": "2026-12-15T16:21:30.828Z",
       "source_type": "aggregator"
     },
     {
@@ -241,7 +241,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T00:02:26.934Z",
+      "checked_at": "2026-12-15T16:21:30.828Z",
       "source_type": "aggregator"
     },
     {
@@ -256,7 +256,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T00:02:26.934Z",
+      "checked_at": "2026-12-15T16:21:30.828Z",
       "source_type": "aggregator"
     },
     {
@@ -271,7 +271,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T00:02:26.934Z",
+      "checked_at": "2026-12-15T16:21:30.828Z",
       "source_type": "aggregator"
     },
     {
@@ -286,7 +286,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T00:02:26.934Z",
+      "checked_at": "2026-12-15T16:21:30.828Z",
       "source_type": "aggregator"
     }
   ]

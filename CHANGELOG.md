@@ -3,6 +3,7 @@
 ## 2026-12-15
 
 - Daily data update: `data/prices.json` and `data/prices.csv` refreshed from the 2026-12-15 08:02 Beijing board snapshot (19 standard groups). Groups whose quotes were not re-confirmed this round retire from the clean-low table.
+- Correction (same day): ranking caliber fixed — fee-undisclosed quotes no longer outrank fee-inclusive ones, and no-warranty/drop-risk listings are excluded from the clean-low table. ChatGPT Plus own-account monthly row corrected from ¥98 (no warranty, fees undisclosed) to ¥107 total / ¥109.94 fee-inclusive monthly. README heading changed to "Today's board lows" to avoid overstating per-row seller-page verification.
 
 ## 2026-12-14
 
