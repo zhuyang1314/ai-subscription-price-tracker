@@ -1,6 +1,6 @@
 {
-  "generated_for_date": "2026-12-15",
-  "board_last_refresh_at": "2026-12-15T00:02:26.934Z",
+  "generated_for_date": "2026-12-16",
+  "board_last_refresh_at": "2026-12-16T00:02:33.800Z",
   "fx_rate_usd_cny": 6.701737,
   "methodology": "Lowest confirmed, in-stock, monthly-rankable quote per standard group from the daily aggregator board snapshot, excluding high-risk, credential-requiring, outlier, no-warranty/drop-risk, shared/seat and seller-owned-account offers. Fee-inclusive quotes rank ahead of fee-undisclosed ones. Group-low anchors are separately re-checked on seller pages for the personal board; rows here are board snapshots, not individually seller-page verified. Prices are timestamped snapshots, not promises. Seller links are intentionally omitted from this public dataset. Where fee_status is undisclosed_on_board, the monthly equivalent excludes any checkout fee not shown on the board; re-verify the checkout total before paying.",
   "rows": [
@@ -16,7 +16,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T16:21:30.828Z",
+      "checked_at": "2026-12-16T00:02:33.800Z",
       "source_type": "aggregator"
     },
     {
@@ -31,7 +31,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "卡密",
       "risk_level": "中",
-      "checked_at": "2026-12-15T16:21:30.828Z",
+      "checked_at": "2026-12-16T00:02:33.800Z",
       "source_type": "aggregator"
     },
     {
@@ -46,7 +46,7 @@
       "fee_status": "included",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T16:21:30.828Z",
+      "checked_at": "2026-12-16T00:02:33.800Z",
       "source_type": "aggregator"
     },
     {
@@ -61,7 +61,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T16:21:30.828Z",
+      "checked_at": "2026-12-16T00:02:33.800Z",
       "source_type": "aggregator"
     },
     {
@@ -76,7 +76,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T16:21:30.828Z",
+      "checked_at": "2026-12-16T00:02:33.800Z",
       "source_type": "aggregator"
     },
     {
@@ -91,7 +91,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T16:21:30.828Z",
+      "checked_at": "2026-12-16T00:02:33.800Z",
       "source_type": "aggregator"
     },
     {
@@ -106,7 +106,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T16:21:30.828Z",
+      "checked_at": "2026-12-16T00:02:33.800Z",
       "source_type": "aggregator"
     },
     {
@@ -121,7 +121,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T16:21:30.828Z",
+      "checked_at": "2026-12-16T00:02:33.800Z",
       "source_type": "aggregator"
     },
     {
@@ -136,7 +136,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T16:21:30.828Z",
+      "checked_at": "2026-12-16T00:02:33.800Z",
       "source_type": "aggregator"
     },
     {
@@ -151,37 +151,22 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T16:21:30.828Z",
+      "checked_at": "2026-12-16T00:02:33.800Z",
       "source_type": "aggregator"
     },
     {
       "service": "Claude",
       "group": "Claude Pro · 自有账号代充",
       "plan": "Claude Pro ｜官方正规充值 【质保30天】",
-      "total_price_cny": 90,
+      "total_price_cny": 104,
       "period_months": 1,
       "period_days": null,
-      "monthly_equiv_cny": 90,
+      "monthly_equiv_cny": 104,
       "monthly_fee_inclusive_cny": null,
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T16:21:30.828Z",
-      "source_type": "aggregator"
-    },
-    {
-      "service": "Cursor",
-      "group": "Cursor Pro · 自有账号代充",
-      "plan": "Gro* Plus 稳定正规渠道月卡直充服务（不支持Gro* bot，支持Cursor、X，质保订阅）",
-      "total_price_cny": 68,
-      "period_months": 1,
-      "period_days": null,
-      "monthly_equiv_cny": 68,
-      "monthly_fee_inclusive_cny": null,
-      "fee_status": "undisclosed_on_board",
-      "account_type": "自有账号代充",
-      "risk_level": "中",
-      "checked_at": "2026-12-15T16:21:30.828Z",
+      "checked_at": "2026-12-16T00:02:33.800Z",
       "source_type": "aggregator"
     },
     {
@@ -196,22 +181,22 @@
       "fee_status": "included",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T00:02:26.934Z",
+      "checked_at": "2026-12-16T00:02:33.800Z",
       "source_type": "seller_site"
     },
     {
       "service": "Google AI · Gemini",
       "group": "Google AI · Gemini Pro · 自有账号代充",
       "plan": "Gemini Pro 月卡直充",
-      "total_price_cny": 107.5,
+      "total_price_cny": 107,
       "period_months": 1,
       "period_days": null,
-      "monthly_equiv_cny": 110.4,
-      "monthly_fee_inclusive_cny": 110.4,
+      "monthly_equiv_cny": 109.89,
+      "monthly_fee_inclusive_cny": 109.89,
       "fee_status": "included",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T00:02:26.934Z",
+      "checked_at": "2026-12-16T00:02:33.800Z",
       "source_type": "aggregator"
     },
     {
@@ -226,7 +211,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T16:21:30.828Z",
+      "checked_at": "2026-12-16T00:02:33.800Z",
       "source_type": "aggregator"
     },
     {
@@ -241,7 +226,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T16:21:30.828Z",
+      "checked_at": "2026-12-16T00:02:33.800Z",
       "source_type": "aggregator"
     },
     {
@@ -256,7 +241,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T16:21:30.828Z",
+      "checked_at": "2026-12-16T00:02:33.800Z",
       "source_type": "aggregator"
     },
     {
@@ -271,7 +256,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T16:21:30.828Z",
+      "checked_at": "2026-12-16T00:02:33.800Z",
       "source_type": "aggregator"
     },
     {
@@ -286,7 +271,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-15T16:21:30.828Z",
+      "checked_at": "2026-12-16T00:02:33.800Z",
       "source_type": "aggregator"
     }
   ]
