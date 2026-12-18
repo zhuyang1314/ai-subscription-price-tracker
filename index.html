@@ -4,43 +4,73 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Subscription Price Tracker — verified daily lows</title>
-<meta name="description" content="Daily verified lowest prices for AI subscriptions, with risk labels. Price information only — no accounts sold.">
+<meta name="description" content="Daily verified lowest prices for AI subscriptions, with last-verified dates, fee status and risk labels. Price information only — no accounts sold.">
 <style>
 body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;margin:0;background:#0f1115;color:#e8eaed}
-main{max-width:960px;margin:0 auto;padding:32px 16px 48px}
-h1{font-size:28px;margin:0 0 8px} .sub{color:#9aa0a6;margin:0 0 20px;line-height:1.6}
+main{max-width:1060px;margin:0 auto;padding:32px 16px 48px}
+h1{font-size:28px;margin:0 0 8px} .sub{color:#9aa0a6;margin:0 0 16px;line-height:1.6}
+.legend{border:1px solid #262b36;border-radius:10px;padding:12px 14px;margin:0 0 16px;color:#c6cbd1;font-size:13px;line-height:1.7}
+.legend b{color:#e8eaed}
 input{width:100%;box-sizing:border-box;padding:12px;border-radius:10px;border:1px solid #333;background:#171a21;color:#e8eaed;font-size:16px;margin-bottom:16px}
 table{width:100%;border-collapse:collapse;font-size:14px}
 th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #262b36;vertical-align:top}
 th{color:#9aa0a6;font-weight:600}.price{font-weight:700;white-space:nowrap}.muted{color:#9aa0a6;font-size:13px;line-height:1.6}
-a{color:#8ab4f8}@media(max-width:640px){.hide{display:none}h1{font-size:22px}}
+.badge{display:inline-block;padding:1px 7px;border-radius:999px;font-size:12px;white-space:nowrap}
+.fee-ok{background:#12351f;color:#7ee2a0}.fee-unknown{background:#3a2c10;color:#f2c94c}
+.risk-medium{background:#3a2c10;color:#f2c94c}.risk-high{background:#3d1616;color:#ff9c9c}.risk-low{background:#12351f;color:#7ee2a0}
+a{color:#8ab4f8}@media(max-width:760px){.hide{display:none}h1{font-size:22px}th,td{padding:8px 5px}}
 </style>
 </head>
 <body>
 <main>
 <h1>AI Subscription Price Tracker</h1>
-<p class="sub">Daily verified lowest prices across AI subscriptions. Quotes requiring your password, 2FA secret, cookie or session credential are labelled high-risk and excluded. Price information only — no accounts sold, no top-up service.</p>
+<p class="sub">Daily verified lowest prices across AI subscriptions. Quotes requiring your password, 2FA secret, cookie or session credential are labelled high-risk and excluded. Price information only — no accounts sold, no top-up service, and seller links are intentionally omitted from this public page.</p>
+<div class="legend">
+<b>How to read this table</b><br>
+• <b>Last verified</b> is when that row's price was last checked on the aggregator board (Beijing time). Prices are timestamped snapshots, not promises — re-check before paying.<br>
+• <b>Fee status:</b> <span class="badge fee-ok">fee included</span> means the monthly figure already includes the checkout fee. <span class="badge fee-unknown">fee undisclosed</span> means the board did not show a checkout fee, so the monthly equivalent <b>excludes</b> any fee charged at checkout and is not directly comparable with fee-inclusive rows.<br>
+• <b>Ranking:</b> within each group, fee-inclusive quotes rank ahead of fee-undisclosed ones, so a fee-undisclosed row only appears as a group's low when no fee-inclusive quote was confirmed for that group that day.<br>
+• <b>Risk:</b> <span class="badge risk-medium">Medium</span> (shown as 中 in the raw data) = a third-party quote that does not require handing over account credentials, but is still not the official store — warranty and after-sales depend on the seller. High-risk quotes (credential handover, no warranty, abnormal bait prices) are excluded from this table entirely.
+</div>
 <input id="q" type="search" placeholder="Search ChatGPT, Claude, Gemini…" aria-label="Search">
-<table><thead><tr><th>Group</th><th>Lowest verified</th><th class="hide">Monthly equiv.</th><th>Risk</th></tr></thead>
-<tbody id="rows"><tr><td colspan="4" class="muted">Loading today's data…</td></tr></tbody></table>
+<table><thead><tr><th>Group</th><th>Lowest verified</th><th class="hide">Monthly equiv.</th><th>Fee status</th><th>Last verified</th><th>Risk</th></tr></thead>
+<tbody id="rows"><tr><td colspan="6" class="muted">Loading today's data…</td></tr></tbody></table>
 <p class="muted" id="meta"></p>
-<p class="muted">Prices are timestamped snapshots, not promises. Where a checkout fee is not disclosed, the monthly equivalent excludes it — re-verify the checkout total before paying. Raw data: <a href="data/prices.json">prices.json</a> · <a href="data/prices.csv">prices.csv</a> · Rules: <a href="docs/verification-rules.md">verification rules</a> · Spotted a wrong price? <a href="https://github.com/zhuyang1314/ai-subscription-price-tracker/issues">Open an issue</a>.</p>
+<p class="muted">Seller type for every row is an aggregator-board listing; account type is shown under each group name. Raw data: <a href="data/prices.json">prices.json</a> · <a href="data/prices.csv">prices.csv</a> · Rules: <a href="docs/verification-rules.md">verification rules</a> · Spotted a wrong price? <a href="https://github.com/zhuyang1314/ai-subscription-price-tracker/issues">Open an issue</a>.</p>
 </main>
 <script>
 let all=[];
 const fmt=n=>n==null?"—":"¥"+Number(n).toLocaleString("zh-CN",{maximumFractionDigits:2});
+const ACCOUNT_EN={"自有账号代充":"own-account top-up","卡密":"redeem code / card key","独享账号":"dedicated account","共享账号":"shared account","车位":"shared seat","未知":"account type unknown"};
+const RISK_EN={"中":["Medium","risk-medium"],"高":["High","risk-high"],"低":["Low","risk-low"]};
+function checkedLabel(r){
+ if(!r.checked_at) return "—";
+ const d=new Date(r.checked_at);
+ if(isNaN(d)) return r.checked_at;
+ return d.toLocaleString("en-CA",{timeZone:"Asia/Shanghai",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false}).replace(",","")+" Beijing";
+}
+function feeBadge(r){
+ return r.fee_status==="included"
+  ? '<span class="badge fee-ok">fee included</span>'
+  : '<span class="badge fee-unknown">fee undisclosed</span><div class="muted">monthly equiv. excludes any checkout fee</div>';
+}
 function render(list){
- document.getElementById("rows").innerHTML=list.length?list.map(r=>`<tr>
-  <td>${r.group}<div class="muted">${r.account_type||""}</div></td>
-  <td class="price">${fmt(r.total_price_cny)}<div class="muted">/ ${r.period_months||1} mo</div></td>
-  <td class="hide">${fmt(r.monthly_fee_inclusive_cny??r.monthly_equiv_cny)}/mo${r.fee_status==="undisclosed_on_board"?'<div class="muted">fee undisclosed</div>':""}</td>
-  <td>${r.risk_level||"—"}</td></tr>`).join("")
-  :'<tr><td colspan="4" class="muted">No match.</td></tr>';
+ document.getElementById("rows").innerHTML=list.length?list.map(r=>{
+  const risk=RISK_EN[r.risk_level]||[r.risk_level||"—","risk-medium"];
+  const period=r.period_days?r.period_days+" days":(r.period_months||1)+" mo";
+  return `<tr>
+  <td>${r.group}<div class="muted">seller type: ${r.source_type==="aggregator"?"aggregator board listing":r.source_type==="seller_site"?"seller-site listing (link omitted)":(r.source_type||"unknown")} · account: ${ACCOUNT_EN[r.account_type]||r.account_type||"unknown"}</div></td>
+  <td class="price">${fmt(r.total_price_cny)}<div class="muted">/ ${period}</div></td>
+  <td class="hide">${fmt(r.monthly_fee_inclusive_cny??r.monthly_equiv_cny)}/mo</td>
+  <td>${feeBadge(r)}</td>
+  <td>${checkedLabel(r)}</td>
+  <td><span class="badge ${risk[1]}">${risk[0]}</span></td></tr>`;}).join("")
+  :'<tr><td colspan="6" class="muted">No match.</td></tr>';
 }
 fetch("data/prices.json").then(r=>r.json()).then(d=>{
  all=d.rows||[];render(all);
- document.getElementById("meta").textContent=`Data for ${d.generated_for_date} · ${all.length} groups · board refreshed ${new Date(d.board_last_refresh_at).toLocaleString()}`;
-}).catch(()=>{document.getElementById("rows").innerHTML='<tr><td colspan="4" class="muted">Data failed to load — see data/prices.json in the repo.</td></tr>';});
+ document.getElementById("meta").textContent=`Data for ${d.generated_for_date} · ${all.length} groups · board refreshed ${new Date(d.board_last_refresh_at).toLocaleString("en-CA",{timeZone:"Asia/Shanghai",hour12:false})} Beijing`;
+}).catch(()=>{document.getElementById("rows").innerHTML='<tr><td colspan="6" class="muted">Data failed to load — see data/prices.json in the repo.</td></tr>';});
 document.getElementById("q").addEventListener("input",e=>{
  const s=e.target.value.toLowerCase();
  render(all.filter(r=>(r.group+" "+r.service).toLowerCase().includes(s)));
