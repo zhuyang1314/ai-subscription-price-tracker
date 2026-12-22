@@ -12,27 +12,29 @@
 - Quotes that require handing over your password, 2FA secret, or session cookie are flagged high-risk and excluded from clean-low conclusions. Abnormally low prices are flagged as suspected bait or scams.
 
 
-## Today's board lows (2026-12-21)
+## Today's board lows (2026-12-22)
 
-Snapshot from the daily board refresh at 2026-12-21 08:02 Beijing time. Lowest confirmed own-account quote per standard group from the daily board snapshot (fee-inclusive quotes rank ahead of fee-undisclosed ones; no-warranty/drop-risk and conditional-renewal listings excluded); high-risk, credential-requiring, shared/seat and seller-owned-account offers are excluded. Prices are timestamped snapshots, not promises — re-verify the checkout total before paying. Full dataset: [`data/prices.json`](data/prices.json) / [`data/prices.csv`](data/prices.csv). Verification rules: [`docs/verification-rules.md`](docs/verification-rules.md).
+Snapshot from the daily board refresh at 2026-12-22 08:02 Beijing time. Lowest confirmed own-account quote per standard group from the daily board snapshot (fee-inclusive quotes rank ahead of fee-undisclosed ones; no-warranty/drop-risk and conditional-renewal listings excluded); high-risk, credential-requiring, shared/seat and seller-owned-account offers are excluded. Prices are timestamped snapshots, not promises — re-verify the checkout total before paying. Full dataset: [`data/prices.json`](data/prices.json) / [`data/prices.csv`](data/prices.csv). Verification rules: [`docs/verification-rules.md`](docs/verification-rules.md).
 
 | Group | Total (CNY) | Period | Monthly equiv. (CNY) | Fee-inclusive monthly | Account type | Risk | Checked at (UTC) |
 |---|---:|---:|---:|---:|---|---|---|
-| ChatGPT Go · 自有账号代充 | 26.00 | 1 mo | 26.00 | undisclosed | 自有账号代充 | 中 | 2026-12-21T00:02:26.589Z |
-| Claude Max 20X · 自有账号代充 | 1458.00 | 1 mo | 1458.00 | undisclosed | 自有账号代充 | 中 | 2026-12-21T00:02:26.589Z |
-| Claude Max 5X · 自有账号代充 | 720.00 | 1 mo | 720.00 | undisclosed | 自有账号代充 | 中 | 2026-12-21T00:02:26.589Z |
-| Claude Pro · 自有账号代充 | 128.00 | 1 mo | 128.00 | undisclosed | 自有账号代充 | 中 | 2026-12-21T00:02:26.589Z |
-| Google AI · Gemini Plus · 自有账号代充 | 42.70 | 1 mo | 42.70 | undisclosed | 自有账号代充 | 中 | 2026-12-21T00:02:26.589Z |
-| Google AI · Gemini Pro · 自有账号代充 | 105.00 | 1 mo | 107.84 | 107.84 | 自有账号代充 | 中 | 2026-12-21T00:02:26.589Z |
-| Google AI · Gemini Ultra 5X · 自有账号代充 | 620.00 | 1 mo | 638.60 | 638.60 | 自有账号代充 | 中 | 2026-12-21T00:02:26.589Z |
-| Google AI · Gemini Ultra · 自有账号代充 | 1350.00 | 1 mo | 1386.45 | 1386.45 | 自有账号代充 | 中 | 2026-12-21T00:02:26.589Z |
-| Grok Plus · 自有账号代充 | 56.00 | 1 mo | 56.00 | undisclosed | 自有账号代充 | 中 | 2026-12-21T00:02:26.589Z |
-| Grok Premium · 自有账号代充 | 128.00 | 1 mo | 128.00 | undisclosed | 自有账号代充 | 中 | 2026-12-20T07:51:53.949Z |
-| Grok Super · 自有账号代充 | 670.00 | 1 mo | 670.00 | undisclosed | 自有账号代充 | 中 | 2026-12-21T00:02:26.589Z |
-| Grok Super月卡 · 自有账号代充 | 710.00 | 1 mo | 710.00 | undisclosed | 自有账号代充 | 中 | 2026-12-21T00:02:26.589Z |
-| Grok Ultra · 自有账号代充 | 1400.00 | 1 mo | 1400.00 | undisclosed | 自有账号代充 | 中 | 2026-12-21T00:02:26.589Z |
-| Notion AI Premium · 自有账号代充 | 40.09 | 2 mo | 20.05 | undisclosed | 自有账号代充 | 中 | 2026-12-21T00:02:26.589Z |
-| Perplexity Pro · 自有账号代充 | 158.00 | 12 mo | 13.17 | undisclosed | 自有账号代充 | 中 | 2026-12-21T00:02:26.589Z |
+| ChatGPT Go · 自有账号代充 | 26.00 | 1 mo | 26.00 | undisclosed | 自有账号代充 | 中 | 2026-12-22T00:02:26.815Z |
+| ChatGPT Pro 20X · 自有账号代充 | 966.93 | 1 mo | 966.93 | undisclosed | 自有账号代充 | 中 | 2026-12-22T00:02:26.815Z |
+| Claude Max 20X · 自有账号代充 | 1460.00 | 1 mo | 1460.00 | undisclosed | 自有账号代充 | 中 | 2026-12-22T00:02:26.815Z |
+| Claude Max 5X · 自有账号代充 | 720.00 | 1 mo | 720.00 | undisclosed | 自有账号代充 | 中 | 2026-12-22T00:02:26.815Z |
+| Claude Pro · 自有账号代充 | 130.00 | 1 mo | 130.00 | undisclosed | 自有账号代充 | 中 | 2026-12-22T00:02:26.815Z |
+| Google AI · Gemini Plus · 自有账号代充 | 40.25 | 1 mo | 40.25 | undisclosed | 自有账号代充 | 中 | 2026-12-22T00:02:26.815Z |
+| Google AI · Gemini Pro · 自有账号代充 | 105.00 | 1 mo | 107.84 | 107.84 | 自有账号代充 | 中 | 2026-12-22T00:02:26.815Z |
+| Google AI · Gemini Ultra 20X · 自有账号代充 | 1280.00 | 1 mo | 1280.00 | undisclosed | 自有账号代充 | 中 | 2026-12-22T00:02:26.815Z |
+| Google AI · Gemini Ultra 5X · 自有账号代充 | 490.08 | 1 mo | 490.08 | undisclosed | 自有账号代充 | 中 | 2026-12-22T00:02:26.815Z |
+| Google AI · Gemini Ultra · 自有账号代充 | 1350.00 | 1 mo | 1386.45 | 1386.45 | 自有账号代充 | 中 | 2026-12-22T00:02:26.815Z |
+| Grok Plus · 自有账号代充 | 55.00 | 1 mo | 55.00 | undisclosed | 自有账号代充 | 中 | 2026-12-22T00:02:26.815Z |
+| Grok Premium · 自有账号代充 | 128.00 | 1 mo | 128.00 | undisclosed | 自有账号代充 | 中 | 2026-12-21T13:05:00.497Z |
+| Grok Spuer月卡 · 自有账号代充 | 710.00 | 1 mo | 710.00 | undisclosed | 自有账号代充 | 中 | 2026-12-22T00:02:26.815Z |
+| Grok Super · 自有账号代充 | 670.00 | 1 mo | 670.00 | undisclosed | 自有账号代充 | 中 | 2026-12-22T00:02:26.815Z |
+| Grok SuperGrok 旧版 · 自有账号代充 | 156.90 | 1 mo | 156.90 | undisclosed | 自有账号代充 | 中 | 2026-12-22T00:02:26.815Z |
+| Grok Utlra月卡 · 自有账号代充 | 1400.00 | 1 mo | 1400.00 | undisclosed | 自有账号代充 | 中 | 2026-12-22T00:02:26.815Z |
+| Notion AI Premium · 自有账号代充 | 40.09 | 2 mo | 20.05 | undisclosed | 自有账号代充 | 中 | 2026-12-22T00:02:26.815Z |
 
 ## Why
 
