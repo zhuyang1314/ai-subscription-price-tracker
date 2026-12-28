@@ -1,7 +1,7 @@
 {
-  "generated_for_date": "2026-12-27",
-  "board_last_refresh_at": "2026-12-27T01:05:41.891Z",
-  "fx_rate_usd_cny": 6.690327,
+  "generated_for_date": "2026-12-28",
+  "board_last_refresh_at": "2026-12-28T01:05:45.946Z",
+  "fx_rate_usd_cny": 6.685703,
   "methodology": "Lowest confirmed, in-stock, monthly-rankable quote per standard group from the daily aggregator board snapshot, excluding high-risk, credential-requiring, outlier, no-warranty/drop-risk, conditional-renewal (previously card-charged, not-yet-expired accounts only), buy-an-account-first conditional tiers, cross-tier mis-grouped listings, shared/seat and seller-owned-account offers. Fee-inclusive quotes rank ahead of fee-undisclosed ones. Group-low anchors are separately re-checked on seller pages for the personal board; rows here are board snapshots, not individually seller-page verified. Prices are timestamped snapshots, not promises. Seller links are intentionally omitted from this public dataset. Where fee_status is undisclosed_on_board, the monthly equivalent excludes any checkout fee not shown on the board; re-verify the checkout total before paying.",
   "rows": [
     {
@@ -46,7 +46,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-27T01:05:41.891Z",
+      "checked_at": "2026-12-28T01:05:45.946Z",
       "source_type": "seller_site"
     },
     {
@@ -61,7 +61,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-27T01:05:41.891Z",
+      "checked_at": "2026-12-28T01:05:45.946Z",
       "source_type": "seller_site"
     },
     {
@@ -76,7 +76,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-27T01:05:41.891Z",
+      "checked_at": "2026-12-28T01:05:45.946Z",
       "source_type": "seller_site"
     },
     {
@@ -91,7 +91,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-27T01:05:41.891Z",
+      "checked_at": "2026-12-28T01:05:45.946Z",
       "source_type": "seller_site"
     },
     {
@@ -106,22 +106,22 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-27T01:05:41.891Z",
+      "checked_at": "2026-12-28T01:05:45.946Z",
       "source_type": "seller_site"
     },
     {
       "service": "Google AI · Gemini",
       "group": "Google AI · Gemini Plus · 自有账号代充",
-      "plan": "【美卡+质保30天】Gemini Plus官网正规充值",
-      "total_price_cny": 40.25,
+      "plan": "【Gemini官充】Google AI Plus 1个月官方卡充｜日区正规账单｜1-5分钟自助｜质保30天订阅",
+      "total_price_cny": 42,
       "period_months": 1,
       "period_days": null,
-      "monthly_equiv_cny": 40.25,
+      "monthly_equiv_cny": 42,
       "monthly_fee_inclusive_cny": null,
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-27T01:05:41.891Z",
+      "checked_at": "2026-12-28T01:05:45.946Z",
       "source_type": "seller_site"
     },
     {
@@ -136,13 +136,13 @@
       "fee_status": "included",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-26T00:02:27.079Z",
+      "checked_at": "2026-12-28T01:05:45.946Z",
       "source_type": "aggregator"
     },
     {
       "service": "Google AI · Gemini",
       "group": "Google AI · Gemini Ultra 20X · 自有账号代充",
-      "plan": "【质保到账，官方卡充】Gemini AI Ultra 20x 200刀 月卡 代充",
+      "plan": "【质保订阅】【正规卡充】Gemini Google AI Ultra 20x 200刀 月卡 代充",
       "total_price_cny": 1069,
       "period_months": 1,
       "period_days": null,
@@ -151,7 +151,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-27T01:05:41.891Z",
+      "checked_at": "2026-12-28T01:05:45.946Z",
       "source_type": "seller_site"
     },
     {
@@ -172,7 +172,7 @@
     {
       "service": "Google AI · Gemini",
       "group": "Google AI · Gemini Ultra · 自有账号代充",
-      "plan": "Gemini Ultra 200刀 土区iOS官方充值",
+      "plan": "Gemini Ultra 200刀 土区iOS官方充值直冲自己账号",
       "total_price_cny": 1350,
       "period_months": 1,
       "period_days": null,
@@ -181,7 +181,7 @@
       "fee_status": "included",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-27T01:05:41.891Z",
+      "checked_at": "2026-12-28T01:05:45.946Z",
       "source_type": "aggregator"
     },
     {
@@ -196,7 +196,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-27T01:05:41.891Z",
+      "checked_at": "2026-12-27T14:05:41.388Z",
       "source_type": "aggregator"
     },
     {
@@ -211,7 +211,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-27T01:05:41.891Z",
+      "checked_at": "2026-12-28T01:05:45.946Z",
       "source_type": "aggregator"
     },
     {
@@ -226,7 +226,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-27T01:05:41.891Z",
+      "checked_at": "2026-12-28T01:05:45.946Z",
       "source_type": "seller_site"
     },
     {
@@ -241,7 +241,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-27T01:05:41.891Z",
+      "checked_at": "2026-12-28T01:05:45.946Z",
       "source_type": "seller_site"
     },
     {
@@ -256,7 +256,7 @@
       "fee_status": "undisclosed_on_board",
       "account_type": "自有账号代充",
       "risk_level": "中",
-      "checked_at": "2026-12-27T01:05:41.891Z",
+      "checked_at": "2026-12-27T15:05:43.537Z",
       "source_type": "aggregator"
     }
   ]

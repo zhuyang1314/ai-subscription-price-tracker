@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-28
+
+- Daily data update: `data/prices.json` and `data/prices.csv` refreshed from the 2026-12-28 09:05 Beijing board snapshot (17 standard groups). Groups whose quotes were not re-confirmed this round retire from the clean-low table.
+
 ## 2026-12-27
 
 - Daily data update: `data/prices.json` and `data/prices.csv` refreshed from the 2026-12-27 09:05 Beijing board snapshot (17 standard groups). Groups whose quotes were not re-confirmed this round retire from the clean-low table.
